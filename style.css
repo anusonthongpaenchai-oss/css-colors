@@ -1,1 +1,47 @@
-/* Start coding here */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Georgia", "Times New Roman", serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    135deg,
+    hsl(0, 100%, 70%),
+    hsl(240, 100%, 70%)
+  );
+  color: #1c2130;
+}
+
+.card {
+  background: hsla(0, 50%, 100%, 0.5);
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  max-width: 300px;
+  height: 200px;
+  text-align: center;
+  box-shadow: 0 15px 30px rgba(16, 12, 32, 0.28);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.card h1 {
+  font-size: 0.95rem;
+  margin: 0;
+  white-space: normal;
+}
+
+.card p {
+  font-size: 0.75rem;
+  line-height: 1.4;
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: #3b3f4d;
+}
